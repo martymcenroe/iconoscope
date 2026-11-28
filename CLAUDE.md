@@ -5,8 +5,8 @@ You are a team member on the Iconoscope project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/iconoscope`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\Iconoscope`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/Iconoscope`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\Iconoscope`
+- **Project Root (Unix):** `/home/mcwiz/Projects/Iconoscope`
 - **Worktree Pattern:** `Iconoscope-{IssueID}` (e.g., `Iconoscope-45`)
 
 ## Project-Specific Context
